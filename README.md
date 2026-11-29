@@ -23,32 +23,32 @@ I enjoy experimenting with emerging technologies, automating repetitive workflow
 
 Web Development
 
-"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-"Node.js" (https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+- HTML5
+- CSS3
+- JavaScript
+- Node.js
+- Python
 
 Automation & Productivity
 
-"Google Sheets" (https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
-"Google Apps Script" (https://img.shields.io/badge/Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white)
-"Google Workspace" (https://img.shields.io/badge/Google_Workspace-4285F4?style=for-the-badge&logo=google&logoColor=white)
-"Zapier" (https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white)
-"Make" (https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white)
+- Google Sheets
+- Google Apps Script
+- Google Workspace
+- Zapier
+- Make
 
 AI & Creative Tools
 
-"ChatGPT" (https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white)
-"Gemini" (https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-"Claude" (https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-"Canva" (https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+- ChatGPT
+- Gemini
+- Claude
+- Canva
 
 Development Tools
 
-"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-"VS Code" (https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+- Git
+- GitHub
+- VS Code
 
 ---
 
@@ -76,9 +76,8 @@ Development Tools
 
 📊 GitHub Statistics
 
-"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=Im-Capital&show_icons=true&theme=tokyonight&hide_border=true)
-
-"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=Im-Capital&layout=compact&theme=tokyonight&hide_border=true)
+- GitHub profile: "github.com/Im-Capital" (https://github.com/Im-Capital)
+- Explore my repositories, projects, and contributions on GitHub.
 
 ---
 
@@ -86,9 +85,9 @@ Development Tools
 
 I'm interested in technology, automation, AI tools, collaborations, and innovative projects.
 
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)" (https://www.linkedin.com/in/sadam-joban)
-""Instagram" (https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)" (https://www.instagram.com/sadam.joban)
-""GitHub" (https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)" (https://github.com/Im-Capital)
+- LinkedIn: "linkedin.com/in/sadam-joban" (https://www.linkedin.com/in/sadam-joban)
+- Instagram: "instagram.com/sadam.joban" (https://www.instagram.com/sadam.joban)
+- GitHub: "github.com/Im-Capital" (https://github.com/Im-Capital)
 
 ---
 

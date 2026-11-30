@@ -53,7 +53,7 @@
 
 ---
 
-# 01 / ABOUT ME
+# 01.  ABOUT ME
 
 <img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer Coding Animation"/>
 
@@ -85,7 +85,7 @@ I enjoy learning independently, experimenting with emerging technologies, and ap
 
 ---
 
-# 02 / PROFESSIONAL EXPERIENCE
+# 02.  PROFESSIONAL EXPERIENCE
 
 ## 🏢 Super Fabrication
 
@@ -154,7 +154,7 @@ Working across digital marketing, business operations, AI-assisted content produ
 
 ---
 
-# 03 / TECHNICAL EXPERTISE
+# 03.  TECHNICAL EXPERTISE
 
 <div align="center">
 
@@ -256,7 +256,7 @@ Working across digital marketing, business operations, AI-assisted content produ
 
 ---
 
-# 04 / PROJECT PORTFOLIO
+# 04.  PROJECT PORTFOLIO
 
 <div align="center">
 
@@ -389,7 +389,7 @@ Practical experience and experimentation with digital video content.
 
 ---
 
-# 05 / GITHUB REPOSITORIES
+# 05.  GITHUB REPOSITORIES
 
 <div align="center">
 
@@ -412,7 +412,7 @@ Practical experience and experimentation with digital video content.
 
 ---
 
-# 06 / DEVELOPMENT TOOLBOX
+# 06.  DEVELOPMENT TOOLBOX
 
 <details>
 <summary><b>🌐 Web Development & Website Platforms</b></summary>
@@ -499,7 +499,7 @@ Practical experience and experimentation with digital video content.
 
 ---
 
-# 07 / GITHUB ANALYTICS
+# 07.  GITHUB ANALYTICS
 
 <div align="center">
 
@@ -531,7 +531,7 @@ Practical experience and experimentation with digital video content.
 
 ---
 
-# 08 / EDUCATION & CERTIFICATION
+# 08.  EDUCATION & CERTIFICATION
 
 ## 🎓 Academic Background
 
@@ -545,7 +545,7 @@ Practical experience and experimentation with digital video content.
 
 ---
 
-# 09 / PROFESSIONAL STRENGTHS
+# 09.  PROFESSIONAL STRENGTHS
 
 <div align="center">
 
@@ -573,7 +573,7 @@ Practical experience and experimentation with digital video content.
 
 ---
 
-# 10 / CAREER DIRECTION
+# 10.  CAREER DIRECTION
 
 I'm interested in growing in the fields of:
 
@@ -590,7 +590,7 @@ I'm interested in growing in the fields of:
 
 ---
 
-# 11 / RESUME & PROFESSIONAL DOCUMENTS
+# 11.  RESUME & PROFESSIONAL DOCUMENTS
 
 <div align="center">
 
@@ -618,7 +618,7 @@ I'm interested in growing in the fields of:
 
 ---
 
-# 12 / CONNECT WITH ME
+# 12.  CONNECT WITH ME
 
 <div align="center">
 
@@ -676,7 +676,7 @@ I'm open to connecting with developers, technology enthusiasts, businesses, and 
 
 ---
 
-# 13 / BEYOND THE CODE
+# 13.  BEYOND THE CODE
 
 A few things that define my interests outside day-to-day development:
 
